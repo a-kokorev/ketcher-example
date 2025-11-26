@@ -10,9 +10,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "ketcher-core": "^2.23.0",
-    "ketcher-react": "^2.23.0",
-    "ketcher-standalone": "^2.23.0",
+    "ketcher-core": "^3.8.0",
+    "ketcher-react": "^3.8.0",
+    "ketcher-standalone": "^3.8.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
